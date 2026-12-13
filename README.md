@@ -1,2 +1,2 @@
-# vareps-wire
+# Vareps Wire package
 
